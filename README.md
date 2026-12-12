@@ -13,8 +13,8 @@ Computer Science graduate interested in **mobile development**, **web developmen
 
 ## 🛠️ Tech I work with
 
-**Languages:** Java · Dart · Python · PHP · JavaScript · SQL
-**Mobile:** Android (Java) · Flutter
-**AI:** RAG · OpenAI API · ChromaDB · Sentence Transformers
-**Backend & data:** Flask · Firebase · MySQL · SQLite / Room
-**Tools:** Git · Android Studio · VS Code
+- **Languages:** Java · Dart · Python · PHP · JavaScript · SQL
+- **Mobile:** Android (Java) · Flutter
+- **AI:** RAG · OpenAI API · ChromaDB · Sentence Transformers
+- **Backend & data:** Flask · Firebase · MySQL · SQLite / Room
+- **Tools:** Git · Android Studio · VS Code
