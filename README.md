@@ -1,20 +1,38 @@
-# Hi, I'm Jood 👋
+<h1 align="center">Jood Alotaibi</h1>
 
-Computer Science graduate interested in **mobile development**, **web development** and **AI**.
+<p align="center">
+  <i>Software developer · Applied AI · Mobile</i>
+</p>
 
-## 🚀 Projects
+<br>
 
-| Project | Description | Tech |
-|---|---|---|
-| [RAG Document Query](https://github.com/joodx11/RAG-Document-Query) | Upload documents and ask questions about them with Retrieval-Augmented Generation; article-aware chunking with Arabic support | Python, Flask, OpenAI, ChromaDB |
-| [SmartStudy Hub](https://github.com/joodx11/SmartStudy-Hub) | Android study planner: tasks, calendar, Pomodoro timer, question bank, statistics and a nearest-library map | Java, Room, Hilt, RxJava, Google Maps |
-| [EduTask](https://github.com/joodx11/EduTask) | Task manager for students with email and Google sign-in | Flutter, Dart, Firebase |
-| [GameXplore](https://github.com/joodx11/GameXplore) | E-commerce site for games with cart, checkout and admin dashboard | PHP, MySQL, HTML/CSS/JS |
+I studied Computer Science at Imam Abdulrahman Bin Faisal University, and most of what I know I learned by building things: for class, for my internship, and sometimes just to see if I could.
 
-## 🛠️ Tech I work with
+During my co-op at **Saudi Aramco** I built a question-answering tool for documents using OpenAI and ChromaDB. For my graduation project, my team and I built **SmartPark**, a campus parking system that pairs a mobile app with magnetic sensors and a Raspberry Pi that reads licence plates at the gate.
 
-- **Languages:** Java · Dart · Python · PHP · JavaScript · SQL
-- **Mobile:** Android (Java) · Flutter
-- **AI:** RAG · OpenAI API · ChromaDB · Sentence Transformers
-- **Backend & data:** Flask · Firebase · MySQL · SQLite / Room
-- **Tools:** Git · Android Studio · VS Code
+Right now I'm most drawn to applied AI, and to apps people actually open every day.
+
+<br>
+
+### Selected work
+
+| | | |
+|:--|:--|:--|
+| **[RAG Document Query](https://github.com/joodx11/RAG-Document-Query)** | Upload PDFs or Word files and ask questions about them. Splits legal documents article by article and handles Arabic. | `Python` `Flask` `ChromaDB` |
+| **[EduTask](https://github.com/joodx11/EduTask)** | A task manager for students, with Google sign-in and cloud sync. | `Flutter` `Firebase` |
+| **[SmartStudy Hub](https://github.com/joodx11/SmartStudy-Hub)** | A study planner for Android: deadlines, a Pomodoro timer, a question bank and a map of nearby libraries. | `Java` `Room` `Hilt` |
+| **[GameXplore](https://github.com/joodx11/GameXplore)** | An online game store with a cart, checkout and an admin panel. | `PHP` `MySQL` |
+
+<br>
+
+### Toolbox
+
+**Languages** &nbsp; Python · Java · Dart · PHP · JavaScript · SQL
+<br>
+**Building with** &nbsp; Flutter · Android · Flask · Firebase · MySQL · Git
+
+<br>
+
+<p align="center">
+  <sub>Always happy to talk about a project, a role or an idea. Find me on LinkedIn.</sub>
+</p>
