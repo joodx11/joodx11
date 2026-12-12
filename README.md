@@ -16,7 +16,7 @@ Right now I'm most drawn to applied AI, and to apps people actually open every d
 
 ### Selected work
 
-| | | |
+| Project | What it does | Built with |
 |:--|:--|:--|
 | **[RAG Document Query](https://github.com/joodx11/RAG-Document-Query)** | Upload PDFs or Word files and ask questions about them. Splits legal documents article by article and handles Arabic. | `Python` `Flask` `ChromaDB` |
 | **[EduTask](https://github.com/joodx11/EduTask)** | A task manager for students, with Google sign-in and cloud sync. | `Flutter` `Firebase` |
