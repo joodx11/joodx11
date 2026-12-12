@@ -1,7 +1,9 @@
-<h1 align="center">Jood Alotaibi</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Jood Alotaibi" width="100%">
+</p>
 
 <p align="center">
-  <i>Software developer · Applied AI · Mobile</i>
+  <a href="https://www.linkedin.com/in/jood-alotaibi11"><img src="https://img.shields.io/badge/LinkedIn-jood--alotaibi11-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <br>
@@ -34,5 +36,5 @@ Right now I'm most drawn to applied AI, and to apps people actually open every d
 <br>
 
 <p align="center">
-  <sub>Always happy to talk about a project, a role or an idea. Find me on LinkedIn.</sub>
+  <sub>Always happy to talk about a project, a role or an idea. <a href="https://www.linkedin.com/in/jood-alotaibi11">Say hi on LinkedIn</a>.</sub>
 </p>
