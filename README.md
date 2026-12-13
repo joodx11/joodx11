@@ -23,6 +23,7 @@ Right now I'm focused on data and AI: retrieval, language models, and turning me
 | Project | What it does | Built with |
 |:--|:--|:--|
 | **[RAG Document Query](https://github.com/joodx11/RAG-Document-Query)** | Upload PDFs or Word files and ask questions about them. Splits legal documents article by article and handles Arabic. | `Python` `Flask` `ChromaDB` |
+| **[Traffic Flow Prediction](https://github.com/joodx11/Traffic-Flow-Prediction)** | Predicts road congestion from vehicle counts with a stacked ensemble of boosting and tree models. | `Python` `scikit-learn` `XGBoost` |
 | **[EduTask](https://github.com/joodx11/EduTask)** | A task manager for students, with Google sign-in and cloud sync. | `Flutter` `Firebase` |
 | **[SmartStudy Hub](https://github.com/joodx11/SmartStudy-Hub)** | A study planner for Android: deadlines, a Pomodoro timer, a question bank and a map of nearby libraries. | `Java` `Room` `Hilt` |
 | **[GameXplore](https://github.com/joodx11/GameXplore)** | An online game store with a cart, checkout and an admin panel. | `PHP` `MySQL` |

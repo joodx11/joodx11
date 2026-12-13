@@ -143,6 +143,6 @@
 <text class="role" x="72" y="212" opacity="0">Data &amp; AI engineering<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.30;.36;1" begin="1.8s" dur="9s" repeatCount="indefinite"/></text>
 <text class="role" x="72" y="212" opacity="0">Designing mobile apps<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.30;.36;1" begin="4.8s" dur="9s" repeatCount="indefinite"/></text>
 <text class="role" x="72" y="212" opacity="0">Shipping things for the web<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.30;.36;1" begin="7.8s" dur="9s" repeatCount="indefinite"/></text>
-<g clip-path="url(#type)"><text class="mono" x="72" y="288"><tspan fill="#2ee6c5">&gt;</tspan> ask("who is jood?") <tspan fill="#2ee6c5">→</tspan> 4 projects · 1 internship · 1 grad project</text></g>
+<g clip-path="url(#type)"><text class="mono" x="72" y="288"><tspan fill="#2ee6c5">&gt;</tspan> ask("who is jood?") <tspan fill="#2ee6c5">→</tspan> 5 projects · 1 internship · 1 grad project</text></g>
 <rect x="70" y="272" width="9" height="20" fill="#2ee6c5"><animate attributeName="x" from="70" to="672" begin="2.4s" dur="3.2s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1" keyTimes="0;1"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>
